@@ -11,9 +11,6 @@
 
 <h2> Olá 👋 bem-vindos ao meu perfil </h2>
 
-- 🎯 <b>Objetivos</b> me tornar full stack JavaScript
-- ❤️ <b>Paixão</b> Livros, jogos, musicas e progamar
-
 </p>
 
 ---
