@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:312e81,100:7c3aed&text=Mardeson%20Pereira&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Full-stack%20%C2%B7%20Produtos%20com%20IA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Produtos+full-stack+de+ponta+a+ponta;IA+aplicada%3A+WhatsApp%2C+voz+e+automa%C3%A7%C3%A3o;TypeScript+do+banco+ao+app;Codando+lado+a+lado+com+agentes+de+IA" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Da+ideia+ao+produto+no+ar;IA+que+atende%2C+entende+e+resolve;Construindo+o+BIPX;Simples+para+quem+usa%2C+s%C3%B3lido+por+dentro" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -16,19 +16,13 @@
 
 ### 🧠 Sobre mim
 
-```ts
-const mardeson = {
-  role: 'Full-stack developer',
-  location: 'Fortaleza, CE',
-  building: 'BIPX: PDV, estoque e pedidos online com atendimento por IA no WhatsApp',
-  ai: ['LLMs no produto', 'transcrição de voz', 'classificação de intenção', 'agentes no fluxo de dev'],
-  stack: ['TypeScript', 'React', 'Node.js', 'PostgreSQL', 'React Native'],
-};
-```
+Desenvolvedor full-stack em Fortaleza. Gosto de pegar uma ideia e levar até virar produto que as pessoas usam todo dia.
 
-- 🚀 Construo produtos completos: API, web, app mobile, desktop e infraestrutura no mesmo monorepo.
-- 🤖 Coloco IA onde ela resolve: atendimento no WhatsApp, áudio virando texto com Whisper e respostas automáticas com LLMs.
-- ⚡ Desenvolvo com agentes de IA no dia a dia, do planejamento ao deploy.
+Hoje construo o **BIPX**, sistema para lojas e restaurantes venderem no balcão, online e pelo WhatsApp, com IA atendendo os clientes.
+
+- 🎯 **Produto antes de código:** primeiro entender o problema, depois escrever a solução.
+- 🤖 **IA com propósito:** ela entra para resolver, não para enfeitar.
+- 🚢 **Entrega contínua:** coloco no ar cedo e melhoro com o uso real.
 
 ---
 
